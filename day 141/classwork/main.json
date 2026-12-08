@@ -1,0 +1,16 @@
+{
+    "students" : {
+        "gurami" : {
+            "name" : "gurami",
+            "grade" : 12
+        },
+        "gabi" : {
+            "name" : "gabi",
+            "grade" : 6
+        },
+        "luka" : {
+            "name" : "luka",
+            "grade" : 7
+        }
+    }
+}

@@ -1,0 +1,35 @@
+.app {
+  padding: 20px;
+}
+
+.cart {
+  border: 1px solid gray;
+  padding: 10px;
+  margin-bottom: 20px;
+}
+
+.cart button {
+  margin-left: 10px;
+}
+
+.items {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.box {
+  width: 250px;
+  border: 1px solid gray;
+  padding: 10px;
+}
+
+.box img {
+  width: 200px;
+  height: 200px;
+  object-fit: contain;
+}
+
+.box button {
+  margin-right: 5px;
+}
